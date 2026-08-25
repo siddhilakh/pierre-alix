@@ -1,0 +1,6 @@
+{
+  "name": "Boulangerie Pierre Alix",
+  "description": "Artisan French bakery in Muswell Hill, London. Handcrafted sourdough bread, viennoiseries, and pastries baked fresh daily with Label Rouge flour.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

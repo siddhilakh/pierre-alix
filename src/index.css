@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-terracotta: #D97736;
+    --color-terracotta-dark: #B85D22;
+    --color-cream: #FAF7F2;
+    --color-cream-soft: #F4EFE6;
+    --color-navy: #0E1B2F;
+    --color-navy-card: #152642;
+    --color-mint: #C4E8D1;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    transition: background-color 0.4s ease, color 0.4s ease;
+  }
+}
+
+/* Typography Utility Classes */
+.font-brush {
+  font-family: 'Caveat', 'Kalam', 'Give You Glory', cursive;
+}
+
+.font-cormorant {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-caps {
+  font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
+}
+
+.font-body {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(217, 119, 54, 0.35);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(217, 119, 54, 0.6);
+}
